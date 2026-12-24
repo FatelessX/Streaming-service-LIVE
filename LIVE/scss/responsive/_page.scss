@@ -1,0 +1,50 @@
+@use '../abstracts/breakpoints' as *;
+
+.page {
+  @include respond-to(xl) {
+    grid-template-columns: 160px minmax(0, 1fr);
+  }
+
+  @include respond-to(md) {
+    grid-template-columns: 100px minmax(0, 1fr);
+  }
+
+  @include respond-to(sm) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'header'
+      'sidebar'
+      'main'
+      'footer';
+  }
+}
+
+.main {
+  @include respond-to(xl) {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  @include respond-to(md) {
+    padding: 30px 24px 40px;
+  }
+
+  @include respond-to(sm) {
+    padding: 24px 16px 32px;
+  }
+}
+
+.container--main,
+.container_main {
+  @include respond-to(lg) {
+    gap: 48px;
+  }
+
+  @include respond-to(md) {
+    gap: 40px;
+  }
+
+  @include respond-to(sm) {
+    gap: 32px;
+  }
+}

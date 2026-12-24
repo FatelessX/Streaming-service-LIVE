@@ -1,0 +1,93 @@
+@use '../abstracts/breakpoints' as *;
+
+
+.streamer-head {
+  @include respond-to(md) {
+    padding: 28px 30px;
+    border-radius: 36px;
+  }
+
+  @include respond-to(sm) {
+    padding: 20px;
+    border-radius: 28px;
+  }
+
+  @include respond-to(xs) {
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 24px;
+  }
+}
+
+.streamer-head__profile {
+  @include respond-to(sm) {
+    gap: 16px;
+    min-width: 0; 
+  }
+}
+
+.streamer-head__avatar {
+  @include respond-to(md) {
+    width: 64px;
+    height: 64px;
+  }
+
+  @include respond-to(sm) {
+    width: 52px;
+    height: 52px;
+  }
+
+  @include respond-to(xs) {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.streamer-head__info {
+  @include respond-to(md) {
+    gap: 6px;
+    height: auto;
+  }
+}
+
+.streamer-head__name {
+  overflow-wrap: anywhere;
+
+  @include respond-to(md) {
+    font-size: 32px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 24px;
+  }
+}
+
+.streamer-head__followers {
+  @include respond-to(md) {
+    font-size: 24px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 18px;
+  }
+}
+
+.streamer-head .btn {
+  @include respond-to(md) {
+    width: 130px;
+    height: 50px;
+    font-size: 24px;
+  }
+
+  @include respond-to(sm) {
+    width: 100px;
+    height: 40px;
+    padding: 8px 16px;
+    font-size: 18px;
+  }
+
+  @include respond-to(xs) {
+    width: 100%;
+  }
+}

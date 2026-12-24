@@ -1,0 +1,143 @@
+@use '../abstracts/breakpoints' as *;
+
+// ===== Плеер (заглушка-превью, название, зрители, стример, Follow) =====
+
+.player {
+  @include respond-to(lg) {
+    gap: 24px;
+    padding-bottom: 28px;
+    border-radius: 36px;
+  }
+
+  @include respond-to(sm) {
+    gap: 16px;
+    padding-bottom: 20px;
+    border-radius: 28px;
+  }
+}
+
+// Экран плеера. Две колонки: высота ниже; одна колонка: пропорция 16:9 вместо фиксированных px,
+// чтобы превью не было слишком высоким на узких экранах
+.player__screen {
+  @include respond-to(lg) {
+    height: 380px;
+  }
+
+  @include respond-to(md) {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+.player__body {
+  @include respond-to(lg) {
+    gap: 28px;
+    padding: 0 28px;
+  }
+
+  @include respond-to(sm) {
+    gap: 20px;
+    padding: 0 20px;
+  }
+}
+
+.player__title {
+  overflow-wrap: anywhere;
+
+  @include respond-to(lg) {
+    font-size: 34px;
+  }
+
+  @include respond-to(md) {
+    font-size: 32px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 24px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 20px;
+  }
+}
+
+.player__top {
+  @include respond-to(sm) {
+    gap: 12px;
+  }
+}
+
+// Нижняя строка: стример слева, кнопка Follow справа
+.player__bottom {
+  @include respond-to(sm) {
+    gap: 12px;
+  }
+}
+
+.player__streamer {
+  @include respond-to(lg) {
+    gap: 20px;
+  }
+
+  @include respond-to(sm) {
+    gap: 12px;
+    min-width: 0; // длинный ник переносится, а не выталкивает кнопку
+  }
+}
+
+.player__avatar {
+  @include respond-to(lg) {
+    width: 64px;
+    height: 64px;
+  }
+
+  @include respond-to(sm) {
+    width: 48px;
+    height: 48px;
+  }
+
+  @include respond-to(xs) {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.player__name {
+  overflow-wrap: anywhere;
+
+  @include respond-to(lg) {
+    font-size: 30px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 22px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 18px;
+  }
+}
+
+// Кнопка Follow (btn--follow). Селектор через родителя, чтобы не затрагивать другие страницы
+.player__bottom .btn {
+  flex-shrink: 0;
+
+  @include respond-to(lg) {
+    width: 130px;
+    height: 50px;
+    font-size: 24px;
+  }
+
+  @include respond-to(sm) {
+    width: 100px;
+    height: 40px;
+    padding: 8px 16px;
+    font-size: 18px;
+  }
+
+  @include respond-to(xs) {
+    width: 90px;
+    height: 36px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,85 @@
+@use '../abstracts/breakpoints' as *;
+
+.not-found {
+  @include respond-to(lg) {
+    min-height: 520px;
+    border-radius: 36px;
+  }
+
+  @include respond-to(md) {
+    min-height: 460px;
+  }
+
+  @include respond-to(sm) {
+    min-height: 360px;
+    padding: 24px 16px;
+    border-radius: 28px;
+  }
+}
+
+// Крупный код «404»: уменьшаем плавно по ступеням
+.not-found__code {
+  @include respond-to(lg) {
+    font-size: 180px;
+  }
+
+  @include respond-to(md) {
+    font-size: 150px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 110px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 88px;
+  }
+}
+
+.not-found__title {
+  @include respond-to(lg) {
+    font-size: 36px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 28px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 24px;
+  }
+}
+
+.not-found__text {
+  @include respond-to(lg) {
+    font-size: 26px;
+  }
+
+  @include respond-to(sm) {
+    margin-top: 12px;
+    font-size: 18px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 16px;
+  }
+}
+
+// Кнопка «Back to home»
+.not-found__btn {
+  @include respond-to(lg) {
+    margin-top: 32px;
+  }
+
+  @include respond-to(sm) {
+    height: 48px;
+    margin-top: 24px;
+    padding: 8px 28px;
+    font-size: 20px;
+  }
+
+  @include respond-to(xs) {
+    height: 44px;
+    font-size: 18px;
+  }
+}
