@@ -1,0 +1,69 @@
+@use '../abstracts/variables' as *;
+
+.player {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-bottom: 40px;
+  overflow: hidden;
+  background-color: $color-bg-card;
+  border-radius: 50px;
+
+  &__screen {
+    height: 500px;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 40px;
+  }
+
+  &__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  &__title {
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  &__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__streamer {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    &:hover .player__name {
+      text-decoration: underline;
+    }
+  }
+
+  &__avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__name {
+    font-size: 40px;
+    font-weight: 500;
+  }
+}

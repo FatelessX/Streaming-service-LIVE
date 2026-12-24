@@ -1,0 +1,72 @@
+@use '../abstracts/breakpoints' as *;
+
+// ===== Чат (заголовок, список сообщений, поле ввода) =====
+
+.chat {
+  @include respond-to(lg) {
+    border-radius: 36px;
+  }
+
+  @include respond-to(sm) {
+    border-radius: 28px;
+  }
+}
+
+.chat__head {
+  @include respond-to(lg) {
+    padding: 20px 20px 16px 28px;
+  }
+
+  @include respond-to(sm) {
+    padding: 16px 20px 12px;
+  }
+}
+
+.chat__title {
+  @include respond-to(lg) {
+    font-size: 32px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 26px;
+  }
+}
+
+.chat__list {
+  @include respond-to(lg) {
+    font-size: 18px;
+  }
+
+  @include respond-to(sm) {
+    padding: 10px 16px;
+    font-size: 16px;
+  }
+}
+
+// Форма: поле ввода тянется на всю свободную ширину вместо фиксированных 291px,
+// иначе в узком чате (400px и меньше) оно вылезает за край
+.chat__form {
+  @include respond-to(xl) {
+    gap: 16px;
+    padding: 14px 24px 20px;
+  }
+
+  @include respond-to(sm) {
+    padding: 12px 16px 16px;
+  }
+}
+
+.chat__input {
+  @include respond-to(xl) {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+}
+
+.chat__send-icon {
+  @include respond-to(sm) {
+    width: 32px;
+    height: 32px;
+  }
+}

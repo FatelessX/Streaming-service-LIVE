@@ -1,0 +1,35 @@
+@use '../abstracts/breakpoints' as *;
+
+// ===== Раскладка страницы трансляции: плеер + чат =====
+// Широкие экраны: чат справа (400px -> 340px). Планшеты и телефоны: чат под плеером.
+
+.watch {
+  // Колонка чата сужается: 440px в макете -> 400px
+  @include respond-to(xl) {
+    grid-template-columns: minmax(0, 1fr) 400px;
+  }
+
+  @include respond-to(lg) {
+    grid-template-columns: minmax(0, 1fr) 340px;
+  }
+
+  // Одна колонка: плеер сверху, чат под ним
+  @include respond-to(md) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// В одной колонке чату нужна своя высота (в две колонки он тянется по высоте плеера)
+.watch__chat {
+  @include respond-to(md) {
+    height: 520px;
+  }
+
+  @include respond-to(sm) {
+    height: 440px;
+  }
+
+  @include respond-to(xs) {
+    height: 400px;
+  }
+}

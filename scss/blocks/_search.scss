@@ -1,0 +1,37 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.search {
+  display: flex;
+  align-items: center;
+  height: 66px;
+  padding: 0 29px;
+  background-color: $color-bg-input;
+  border: 3px solid $color-border-input;
+  border-radius: 43px;
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    font-size: 26px;
+    color: $color-text;
+    background: none;
+    border: 0;
+    outline: none;
+
+    &::placeholder {
+      color: $color-text;
+      opacity: 0.9;
+    }
+  }
+
+  &__btn {
+    @include flex-center;
+  }
+
+  &__icon {
+    width: 34px;
+    height: 34px;
+  }
+}

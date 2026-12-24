@@ -1,0 +1,17 @@
+@use '../abstracts/variables' as *;
+
+.container {
+  width: 100%;
+  max-width: $container-width;
+  margin: 0 auto;
+
+  &--main {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  &--compact {
+    gap: 20px;
+  }
+}

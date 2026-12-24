@@ -1,0 +1,63 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+
+  &__list {
+    @include reset-list;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 27.5px;
+  }
+}
+
+.category-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 250 / 378;
+  overflow: hidden;
+  border-radius: 35px;
+  transition: transform 0.2s;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba($color-accent, 0) 65%,
+      rgba($color-accent, 0.5) 100%
+    );
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__name {
+    position: absolute;
+    top: 73.54%;
+    right: 6%;
+    left: 6%;
+    z-index: 1;
+    font-size: 30px;
+    font-weight: 500;
+    text-align: center;
+  }
+}

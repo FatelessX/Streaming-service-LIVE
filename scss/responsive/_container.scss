@@ -1,0 +1,11 @@
+@use '../abstracts/breakpoints' as *;
+
+.container--compact {
+  @include respond-to(lg) {
+    gap: 20px;
+  }
+
+  @include respond-to(sm) {
+    gap: 16px;
+  }
+}

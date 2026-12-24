@@ -1,0 +1,52 @@
+@use '../abstracts/breakpoints' as *;
+
+
+.stream-card--category .stream-card__body {
+  @include respond-to(lg) {
+    gap: 16px;
+    padding: 16px 16px 20px;
+  }
+
+  @include respond-to(sm) {
+    gap: 12px;
+    padding: 12px 12px 14px;
+  }
+}
+
+.stream-card__thumb {
+  @include respond-to(lg) {
+    width: 70px;
+    height: 104px;
+  }
+
+  @include respond-to(sm) {
+    width: 56px;
+    height: 84px;
+    border-radius: 8px;
+  }
+
+  @include respond-to(xs) {
+    width: 64px;
+    height: 96px;
+  }
+}
+
+.stream-card__info {
+  @include respond-to(sm) {
+    padding-bottom: 4px;
+  }
+}
+
+.stream-card__category {
+  @include respond-to(lg) {
+    font-size: 22px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 16px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,55 @@
+@use 'base/base';
+@use 'blocks/page';
+@use 'blocks/container';
+@use 'blocks/header';
+@use 'blocks/sidebar';
+@use 'blocks/categories';
+@use 'blocks/footer';
+@use 'blocks/streams';
+@use 'blocks/stream-card';
+@use 'blocks/streamers';
+@use 'blocks/streamer-card';
+@use 'blocks/search';
+@use 'blocks/select';
+@use 'blocks/control';
+@use 'blocks/btn';
+@use 'blocks/category-hero';
+@use 'blocks/section-head';
+@use 'blocks/streamer-head';
+@use 'blocks/watch';
+@use 'blocks/player';
+@use 'blocks/viewers';
+@use 'blocks/chat';
+@use 'blocks/about';
+@use 'blocks/not-found';
+
+// --- Общее: сетка страницы, шапка, сайдбар, футер ---
+@use 'responsive/page' as r-page;
+@use 'responsive/container' as r-container;
+@use 'responsive/header' as r-header;
+@use 'responsive/sidebar' as r-sidebar;
+@use 'responsive/footer' as r-footer;
+
+// --- Главная ---
+@use 'responsive/categories' as r-categories;
+@use 'responsive/streams' as r-streams;
+@use 'responsive/streamers' as r-streamers;
+
+// --- Страница категории ---
+@use 'responsive/category-hero' as r-category-hero;
+@use 'responsive/control' as r-control;
+
+// --- Страница стримера ---
+@use 'responsive/section-head' as r-section-head;
+@use 'responsive/streamer-head' as r-streamer-head;
+@use 'responsive/stream-card-category' as r-stream-card-category;
+
+// --- Страница трансляции ---
+@use 'responsive/watch' as r-watch;
+@use 'responsive/player' as r-player;
+@use 'responsive/viewers' as r-viewers;
+@use 'responsive/chat' as r-chat;
+@use 'responsive/about' as r-about;
+
+// --- Страница 404 ---
+@use 'responsive/not-found' as r-not-found;

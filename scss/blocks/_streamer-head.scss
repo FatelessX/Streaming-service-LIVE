@@ -1,0 +1,49 @@
+@use '../abstracts/variables' as *;
+
+.streamer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: $color-bg-card;
+  border-radius: 50px;
+
+  &__profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+
+  &__avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 81px;
+  }
+
+  &__name {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  &__followers {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1;
+    color: $color-text-muted;
+  }
+
+  &__btn {
+    width: 152px;
+    font-size: 31px;
+    border-radius: 8px;
+  }
+}
